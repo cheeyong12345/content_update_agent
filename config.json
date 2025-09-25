@@ -1,0 +1,8 @@
+{
+    "update_schedule": "09:00",
+    "max_content_length": 4000,
+    "rate_limit_delay": 2,
+    "bot_token": "",
+    "admin_user_id": "",
+    "promotion_channel_id": ""
+}

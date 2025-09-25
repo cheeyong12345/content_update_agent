@@ -1,0 +1,7 @@
+# Add your daily update links here, one per line
+# Lines starting with # are comments and will be ignored
+
+# Example links:
+# https://example.com/product-updates
+# https://news.example.com/daily-news
+# https://blog.example.com/latest

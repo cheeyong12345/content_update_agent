@@ -1,0 +1,17 @@
+[
+    {
+        "urls": ["https://techcrunch.com", "https://venturebeat.com"],
+        "category": "technology",
+        "auto_categorize": false
+    },
+    {
+        "urls": ["https://producthunt.com"],
+        "category": "product",
+        "auto_categorize": true
+    },
+    {
+        "urls": ["https://news.ycombinator.com"],
+        "category": "news",
+        "auto_categorize": true
+    }
+]

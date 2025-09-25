@@ -1,0 +1,29 @@
+{
+  "name": "content-update-agent",
+  "version": "1.0.0",
+  "description": "AI agent that processes links and updates content to your existing Telegram bot",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js --schedule",
+    "test": "node main.js --test",
+    "dev": "nodemon main.js --schedule"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "1.0.0-rc.12",
+    "cron": "^3.1.6",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "content",
+    "automation",
+    "scraping"
+  ],
+  "author": "",
+  "license": "MIT"
+}
